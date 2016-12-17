@@ -107,10 +107,10 @@ Available functions
 On your proxmox client object you can use `get()`, `create()`, `set()` and `delete()` functions for all resources specified at [PVE2 API Documentation](http://pve.proxmox.com/pve-docs/api-viewer/index.html
 ), params are passed as the second parameter in an associative array.
 
-- [[Read more about `create()` function|Creating-resources]].
-- [[Read more about `get()` function|Getting-resources]].
-- [[Read more about `set()` function|Updating-resources]].
-- [[Read more about `delete()` function|Deleting-resources]].
+- [[Read more about create() function|Creating-resources]].
+- [[Read more about get() function|Getting-resources]].
+- [[Read more about set() function|Updating-resources]].
+- [[Read more about delete() function|Deleting-resources]].
 
 
 Also any ProxmoxVE object has this functions that might be useful to you:
