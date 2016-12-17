@@ -76,4 +76,4 @@ FAQ
 
 **How can I know what resource paths are available and which params needs to be passed?**
 
-It's all in the [PVE2 API Documentation](http://pve.proxmox.com/pve2-api-doc/).
+It's all in the [PVE2 API Documentation](http://pve.proxmox.com/pve-docs/api-viewer/index.html).
