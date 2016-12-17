@@ -104,13 +104,13 @@ Array
 Available functions
 -------------------
 
-On your proxmox client object you can use `get()`, `create()`, `set()` and `delete()` functions for all resources specified at [PVE2 API Documentation](http://pve.proxmox.com/pve2-api-doc/
+On your proxmox client object you can use `get()`, `create()`, `set()` and `delete()` functions for all resources specified at [PVE2 API Documentation](http://pve.proxmox.com/pve-docs/api-viewer/index.html
 ), params are passed as the second parameter in an associative array.
 
-- [Read more about create() function](./create.md).
-- [Read more about get() function](./get.md).
-- [Read more about set() function](./set.md).
-- [Read more about delete() function](./delete.md).
+- [[Read more about `create()` function|Creating-resources]].
+- [[Read more about `get()` function|Getting-resources]].
+- [[Read more about `set()` function|Updating-resources]].
+- [[Read more about `delete()` function|Deleting-resources]].
 
 
 Also any ProxmoxVE object has this functions that might be useful to you:
@@ -249,7 +249,7 @@ $proxmox = new ProxmoxVE\Proxmox($customCredentials);
 Set and get response type
 -------------------------
 
-You must now that the proxmox webservice API can give you responses in *json*, *extjs*, *html*, *text* and secretely *png* for server graphics. You can specify the response format using `setResponseType()` function.
+You must know that the proxmox webservice API can give you responses in *json*, *extjs*, *html*, *text* and secretely *png* for server graphics. You can specify the response format using `setResponseType()` function.
 
 ```php
 <?php
@@ -330,4 +330,4 @@ Consult the [ProxmoxVE API](http://pve.proxmox.com/wiki/Proxmox_VE_API) article 
 
 **I need more docs!**
 
-See the [doc](https://github.com/ZzAntares/ProxmoxVE/tree/master/doc) directory for more detailed documentation. Or use the [Proxmox forums support](http://forum.proxmox.com/).
+See the [wiki](https://github.com/ZzAntares/ProxmoxVE/wiki) for more detailed documentation. Or use the [Proxmox forums support](http://forum.proxmox.com/).
